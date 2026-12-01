@@ -1,15 +1,19 @@
-async function listarCategorias(req, res) {
-  const tarefas = await tarefaService.listarTarefas();
+// CONTROLLER: recebe da rota, chama o service e devolve a resposta.
+
+const categoriaService = require("../services/categoriaService");
+
+async function listar(req, res) {
+  const categorias = await categoriaService.listarCategorias();
   res.status(200).json(categorias);
 }
 
-async function buscarCategoriaPorId(req, res) {
-  const tarefa = await categoriaServiceService.buscarCategoriaPorId(req.params.id);
-  if (!tarefa) {
-    res.status(404).json({ erro: "Tarefa nao encontrada" });
+async function buscarPorId(req, res) {
+  const categoria = await categoriaService.buscarCategoriaPorId(req.params.id);
+  if (!categoria) {
+    res.status(404).json({ erro: "Categoria nao encontrada" });
     return;
   }
-  res.status(200).json(categorias);
+  res.status(200).json(categoria);
 }
 
 async function criar(req, res) {
@@ -18,12 +22,11 @@ async function criar(req, res) {
     res.status(400).json({ erro: erro });
     return;
   }
-  const novaTarefa = await categoriaService.criarCategoria(req.body);
-  res.status(201).json(novaTarefa);
+  const novaCategoria = await categoriaService.criarCategoria(req.body);
+  res.status(201).json(novaCategoria);
 }
 
-async function deletarCategoria(req, res) {
-  const id = req.params.id;
+async function deletar(req, res) {
   const apagado = await categoriaService.deletarCategoria(req.params.id);
 
   if (!apagado) {
@@ -33,8 +36,8 @@ async function deletarCategoria(req, res) {
 }
 
 module.exports = {
-  listarCategorias,
-  buscarCategoriaPorId,
-  criarCategoria,
-  deletarCategoria,
+  listar,
+  buscarPorId,
+  criar,
+  deletar,
 };
