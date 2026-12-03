@@ -61,10 +61,10 @@ API de gestão de tarefas feita com Node.js, Express e MySQL, no padrão MVC.
 
 ![Quadro no fim do Sprint 2](docs/sprint2-fim.png)
 
-**Placar do `npm run conferir`:** Sprint 1: _(14)_ de 14 · Sprint 2: _(preencher)_ de 8 · Bônus: _(preencher)_ de 5
+**Placar do `npm run conferir`:** Sprint 1: _(14)_ de 14 · Sprint 2: _(8)_ de 8 · Bônus: _(5)_ de 5
 
 ## Reflexão final
 
 - **O que aprendi:** _(Aprendi maneiras para me organizar melhor durante o processo de construção do código)_
-- **O que foi mais difícil:** _(preencher)_
-- **O que eu faria diferente:** _(preencher)_
+- **O que foi mais difícil:** _(Compreender alguns comandos e analisar o que deve ser completado corretamente)_
+- **O que eu faria diferente:** _(Organizaria melhor o meu tempo)_
